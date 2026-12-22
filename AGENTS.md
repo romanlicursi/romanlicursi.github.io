@@ -74,6 +74,9 @@ Deploys via GitHub Pages from `main` (live ~30s after push). Vercel is NOT conne
   pipeline reviews, and the Clay and Gong-to-Slack automations. Location is "San Francisco · Remote".
 - Removed at Roman's request: the 36% undercount fix (it no longer appears anywhere on the page).
 - Added a wide "Personal Agent Operating System" card at the top of the second projects grid.
+- Title is now "GTM Engineer (Part-time)" at Together AI since Oct 2026 (the meta line keeps "GTM Systems
+  Intern, Apr - Oct 2026"). The hero caption says "GTM Engineer, Together AI". No semicolons in site copy.
+- The Resume PDF was rebuilt from `~/os/resume/build_resumes.py` (GTM Engineer & Applied AI variant).
 
 ## Where we left off (2026-10-12)
 
