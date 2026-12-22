@@ -147,15 +147,14 @@
             <div>
               <div class="exp-role">GTM Systems Intern</div>
               <div class="exp-company">Together AI</div>
-              <div class="exp-meta">Apr 2026 - Present &middot; San Francisco Bay Area</div>
+              <div class="exp-meta">Apr 2026 - Present &middot; San Francisco &middot; Remote</div>
               <ul class="exp-bullets">
-                <li>Built an internal AI agent for the GTM team that answers account questions from Salesforce, product usage, call transcripts and buying signals, with an automated eval suite that catches wrong answers before each release; cut heavy-query latency from 165 s to 6.3 s (26x).</li>
-                <li>Built an evaluation harness that generates realistic questions, runs the real agent on live data and grades the answers with an independent model. It found that a typed company name could silently return a different company's data; centralized the matching logic and verified the fix on a 98/98 trap battery with no regressions.</li>
-                <li>Built production automation in Clay, Slack and webhooks that enriches inbound leads and routes buying signals to reps.</li>
-                <li>Scaled the team's ABM app 10x (129 to 1,319 accounts) on live Salesforce data, and found and fixed a 36% undercount on a VP-facing meetings metric before a leadership pipeline review.</li>
-                <li>Built lead-scoring and reporting dashboards for demand-gen leadership in Hex and Snowflake; before rollout, showed the proposed MQL model would cut volume from 14,964 to 5,521 leads.</li>
-                <li>Building the Ironclad contract workflow and its Salesforce integration for a new quote-to-cash process, with the implementation partner. An approved quote generates the customer Order Form, replacing a hand-filled Word template with 20 blanks, and the signed contract syncs back to the Salesforce Opportunity in under a minute.</li>
-                <li>Supporting the Salesforce Revenue Cloud (CPQ) rollout: built a working quote-to-contract prototype used in the platform evaluation, and a demo app that showed finance, product and commerce stakeholders how quote values flow into the order form.</li>
+                <li>Built and deployed in Salesforce an AI assistant that answers reps' account questions from CRM, product usage, billing, sales calls and buying signals. Every release must pass an eval suite; cut heavy-query latency 26x (165 s to 6.3 s).</li>
+                <li>Own the Ironclad contract lifecycle (CLM) implementation: built the order form, MSA, NDA and vendor contract flows with strategic finance and legal. An approved quote generates the order form, and the signed contract syncs back to Salesforce in under a minute.</li>
+                <li>Supporting the Salesforce Revenue Cloud (CPQ) rollout: vendor selection, pricing and approval logic with the implementation partner, edge-case testing, and RevOps office hours with account executives.</li>
+                <li>Scaled the team's ABM app 10x (129 to 1,319 accounts) on live Salesforce data.</li>
+                <li>Built lead-scoring dashboards in Snowflake and Hex and presented them in pipeline reviews with the CRO and VPs of Sales and RevOps; showed the proposed MQL model would cut leads from 14,964 to 5,521 before rollout.</li>
+                <li>Built production automations: Clay enrichment that routes buying signals to reps, and a Gong-to-Slack feed that posts competitor mentions, pricing objections and deal stage from every sales call.</li>
               </ul>
             </div>
           </div>
@@ -487,6 +486,37 @@
 
         <div class="projects-grid">
           <article class="card card--wide stagger-item" style="--stagger:0ms">
+            <div class="project-top">
+              <span class="project-title">Personal Agent Operating System</span>
+              <span class="project-date">2026</span>
+            </div>
+            <div class="stack-chips">
+              <span class="chip">Claude Code</span>
+              <span class="chip">MCP</span>
+              <span class="chip">CLI Integrations</span>
+              <span class="chip">Subagents</span>
+              <span class="chip">Hooks</span>
+              <span class="chip">Scheduled Jobs</span>
+            </div>
+            <p class="project-desc">
+              A personal operating system built on Claude Code and connected through CLI and MCP to the tools I
+              work in every day: Salesforce, HubSpot, Google Drive, Notion, Clay, Gong and Slack. It carries 30+
+              custom skills and specialist agents for Salesforce, HubSpot and data work, a two-tier memory so
+              context carries across sessions, and scheduled jobs that run research and audits unattended.
+            </p>
+            <div class="project-proof">
+              <span class="project-proof-label">How it's verified</span>
+              <p>Guardrails live in code, not prompts: hooks stop risky writes to live systems and ask first, outward messages are drafted and never sent automatically, and a build counts as done only after a fresh-context review against its written spec.</p>
+            </div>
+            <div class="project-metrics">
+              <span>30+ skills and agents</span>
+              <span>7 connected work tools</span>
+              <span>Write-guard hooks</span>
+              <span>Fresh-context build review</span>
+            </div>
+          </article>
+
+          <article class="card card--wide stagger-item" style="--stagger:70ms">
             <div class="project-top">
               <span class="project-title">Autonomous Job Discovery System</span>
               <span class="project-date">2026</span>

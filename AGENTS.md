@@ -67,6 +67,14 @@ Deploys via GitHub Pages from `main` (live ~30s after push). Vercel is NOT conne
   (pending acceptance at https://github.com/romanlicursi/romanlicursi.github.io/invitations).
   Personal account `romanlicursi` is admin. Deploy = push to `main`; no Vercel involvement.
 
+## Where we left off (2026-12-21)
+
+- Together AI section cut from 10 bullets to 6, highest-value first: the AI assistant (deployed in
+  Salesforce), Ironclad CLM ownership, Revenue Cloud support, the ABM app, dashboards presented in
+  pipeline reviews, and the Clay and Gong-to-Slack automations. Location is "San Francisco · Remote".
+- Removed at Roman's request: the 36% undercount fix (it no longer appears anywhere on the page).
+- Added a wide "Personal Agent Operating System" card at the top of the second projects grid.
+
 ## Where we left off (2026-10-12)
 
 - Shipped the four "Scroll depth" additions (see Design): hero depth on scroll, pointer lean, headline
@@ -80,7 +88,7 @@ Deploys via GitHub Pages from `main` (live ~30s after push). Vercel is NOT conne
   "Traditional RevOps..." statement and its sub-line). Its `.positioning*` rules are still in
   `styles.css` and `aurora.css`, unused.
 - The middle headline stat is now 10x (ABM app, 129 to 1,319 accounts) in place of the 36% undercount
-  fix. The 36% fix stays in the Together AI bullet.
+  fix. The 36% fix was removed on 2026-12-21.
 
 ## Where we left off (2026-10-04, role-fit pass)
 
